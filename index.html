@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fall Waves: 3D obstacle race for Android</title>
-<meta name="description" content="Fall Waves is a colourful 3D obstacle race for Android with 800 levels in 8 worlds above the sea.">
+<meta name="description" content="Fall Waves is a colourful 3D obstacle race for Android with 1800 levels in 18 worlds above the sea.">
 <meta name="theme-color" content="#0d7fe0">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -19,29 +19,40 @@
 <div class="rail"></div>
 <main>
 <section class="worlds" id="worlds"><div class="in">
-<h2>800 levels in 8 worlds</h2>
+<h2>1800 levels in 18 worlds</h2>
 <p>You start on the easy islands. Every level is a little harder than the one before. Tap a world to look around.</p>
 <div class="stage"><img id="view" src="img/world1.jpg" width="1280" height="720" alt="Sunny Islands race track"><div aria-live="polite"><h3 id="name">Sunny Islands</h3><span id="range">Levels 1 to 100</span></div></div>
 <div class="pick">
 <button type="button" aria-pressed="true" data-n="1" data-name="Sunny Islands" data-c="#0d7fe0" data-t="Palms, sailing boats and spinning beams above blue water."><img src="img/world1_small.jpg" width="320" height="180" alt="Sunny Islands"></button>
-<button type="button" aria-pressed="false" data-n="2" data-name="Lava Land" data-c="#c8431a" data-t="Volcanoes all around, and you do not want to miss that jump."><img src="img/world2_small.jpg" width="320" height="180" alt="Lava Land"></button>
+<button type="button" aria-pressed="false" data-n="2" data-name="Lava Shores" data-c="#c8431a" data-t="Volcanoes all around, and you do not want to miss that jump."><img src="img/world2_small.jpg" width="320" height="180" alt="Lava Shores"></button>
 <button type="button" aria-pressed="false" data-n="3" data-name="Frozen Coast" data-c="#1f74c9" data-t="Icebergs, snow and barrels rolling your way."><img src="img/world3_small.jpg" width="320" height="180" alt="Frozen Coast"></button>
 <button type="button" aria-pressed="false" data-n="4" data-name="Jungle Bay" data-c="#0b7f77" data-t="Swinging balls between the trees."><img src="img/world4_small.jpg" width="320" height="180" alt="Jungle Bay"></button>
 <button type="button" aria-pressed="false" data-n="5" data-name="Candy Kingdom" data-c="#c22f86" data-t="Cupcakes, lollipops and big red boxing gloves."><img src="img/world5_small.jpg" width="320" height="180" alt="Candy Kingdom"></button>
 <button type="button" aria-pressed="false" data-n="6" data-name="Space Station" data-c="#33178f" data-t="Neon rings and planets over a dark sea."><img src="img/world6_small.jpg" width="320" height="180" alt="Space Station"></button>
 <button type="button" aria-pressed="false" data-n="7" data-name="Desert Dunes" data-c="#a55a10" data-t="Rock towers, cactus islands and long hops."><img src="img/world7_small.jpg" width="320" height="180" alt="Desert Dunes"></button>
-<button type="button" aria-pressed="false" data-n="8" data-name="Crown Arena" data-c="#5a1f9e" data-t="The last 100 levels, and the hardest."><img src="img/world8_small.jpg" width="320" height="180" alt="Crown Arena"></button>
+<button type="button" aria-pressed="false" data-n="8" data-name="Crown Arena" data-c="#5a1f9e" data-t="Banners, golden towers and a hard road through them."><img src="img/world8_small.jpg" width="320" height="180" alt="Crown Arena"></button>
+<button type="button" aria-pressed="false" data-n="9" data-name="Splash Park" data-c="#0a8fb5" data-t="Long slides and bouncy boats, all mixed together."><img src="img/world9_small.jpg" width="320" height="180" alt="Splash Park"></button>
+<button type="button" aria-pressed="false" data-n="10" data-name="Boat Harbour" data-c="#1c5fc4" data-t="Get into your own boat and steer for the gap."><img src="img/world10_small.jpg" width="320" height="180" alt="Boat Harbour"></button>
+<button type="button" aria-pressed="false" data-n="11" data-name="Coral Reef" data-c="#c8425a" data-t="Corals beside the track, turning discs on the water."><img src="img/world11_small.jpg" width="320" height="180" alt="Coral Reef"></button>
+<button type="button" aria-pressed="false" data-n="12" data-name="Sunset Beach" data-c="#b8551a" data-t="Rolling logs and late sun over pink water."><img src="img/world12_small.jpg" width="320" height="180" alt="Sunset Beach"></button>
+<button type="button" aria-pressed="false" data-n="13" data-name="Flower Valley" data-c="#3b8a2e" data-t="Big flowers, and spinning wheels to cross."><img src="img/world13_small.jpg" width="320" height="180" alt="Flower Valley"></button>
+<button type="button" aria-pressed="false" data-n="14" data-name="Moonlight Bay" data-c="#3a3fae" data-t="Slides that never seem to end."><img src="img/world14_small.jpg" width="320" height="180" alt="Moonlight Bay"></button>
+<button type="button" aria-pressed="false" data-n="15" data-name="Windmill Coast" data-c="#2378b8" data-t="Windy hops from boat to boat."><img src="img/world15_small.jpg" width="320" height="180" alt="Windmill Coast"></button>
+<button type="button" aria-pressed="false" data-n="16" data-name="Crystal Shore" data-c="#157f9e" data-t="Crystals, ice cream and balls that swing between them."><img src="img/world16_small.jpg" width="320" height="180" alt="Crystal Shore"></button>
+<button type="button" aria-pressed="false" data-n="17" data-name="Autumn Lake" data-c="#a8521c" data-t="Golden leaves, and waves that roll under your feet."><img src="img/world17_small.jpg" width="320" height="180" alt="Autumn Lake"></button>
+<button type="button" aria-pressed="false" data-n="18" data-name="Wave Kingdom" data-c="#5b2bb0" data-t="The last 100 levels, and the hardest."><img src="img/world18_small.jpg" width="320" height="180" alt="Wave Kingdom"></button>
 </div>
 </div></section>
 <section class="race in" id="race">
 <div><h2>Fall in, climb out, keep running</h2>
-<p>Up to 38 beans start together. If you land in the water you are back at the last checkpoint, but the clock does not stop.</p></div>
+<p>Up to 38 runners start together. If you land in the water you are back at the last checkpoint, but the clock does not stop.</p></div>
 <video controls playsinline preload="none" poster="img/race.jpg" src="race.mp4" width="1280" height="576">Your browser cannot play this video.</video>
 </section>
 <section class="ways"><div class="in"><div class="sheet">
 <h2>More ways to play</h2>
 <dl>
-<div><dt>Master Round</dt><dd>Finish all 800 levels, then run them again, built harder.</dd></div>
+<div><dt>Master Round</dt><dd>Finish all 1800 levels, then run them again, built harder.</dd></div>
+<div><dt>Your own boat</dt><dd>Twelve boats with colours and parts to unlock. They all sail equally fast.</dd></div>
 <div><dt>Championship</dt><dd>Several rounds in a row, with fewer places each time.</dd></div>
 <div><dt>Party games</dt><dd>Falling tiles, a tail to steal, a tower to climb before the water.</dd></div>
 <div><dt>Survival</dt><dd>Stay on the platform longer than everybody else.</dd></div>
