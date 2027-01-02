@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fall Waves: report a player</title>
+<meta name="description" content="Report a player who breaks the rules of Fall Waves.">
+<meta name="theme-color" content="#0d7fe0">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top" aria-label="Main"><div class="in"><a href="./">Home</a><a href="privacy-policy/">Privacy Policy</a><a href="terms-and-conditions/">Terms &amp; Conditions</a></div></nav>
+<main class="paper"><div class="in"><a class="home" href="index.html"><img src="img/logo.webp" width="900" height="496" alt="Fall Waves home page"></a>
+<h1>Report a Fall Waves player</h1>
+<p>Tell us about insults, threats, sexual content, cheating or anything else that breaks our <a href="terms-and-conditions/">terms</a>. When you come here from the game, the player is already filled in and already blocked for you.</p>
+<form id="f">
+<p><label for="n">Player name, with the number after the # sign</label><br><input id="n" required maxlength="60" style="width:100%;font:inherit;padding:.6em"></p>
+<p><label for="r">What happened?</label><br><select id="r" style="width:100%;font:inherit;padding:.6em"><option>Insults or harassment</option><option>Threats</option><option>Sexual content</option><option>Danger for a child</option><option>Advertising or asking for personal details</option><option>Offensive player name</option><option>Cheating</option><option>Something else</option></select></p>
+<p><label for="m">Messages and details</label><br><textarea id="m" rows="6" maxlength="1500" style="width:100%;font:inherit;padding:.6em"></textarea></p>
+<p><button style="font:inherit;padding:.7em 1.4em;cursor:pointer">Write the e-mail</button></p></form>
+<p>Your e-mail app opens with the report. Nothing is sent before you send the e-mail. If it does not open, write to <a href="mailto:kamalhussain1634@gmail.com?subject=Fall%20Waves%20report">kamalhussain1634@gmail.com</a>.</p>
+<h2>What we do</h2>
+<p>We look at every report. Whoever seriously or repeatedly breaks the terms can lose ranking entries or the online account. If a child is in danger, call your local police first.</p>
+<script>
+var q=new URLSearchParams(location.hash.slice(1)),$=function(i){return document.getElementById(i)};
+$('n').value=(q.get('n')||'').slice(0,60);$('m').value=q.getAll('m').slice(0,5).join('\n').slice(0,1500);
+$('f').onsubmit=function(e){e.preventDefault();location.href='mailto:kamalhussain1634@gmail.com?subject='+encodeURIComponent('Fall Waves report: '+$('r').value)+'&body='+encodeURIComponent('Player: '+$('n').value+'\nRoom tag: '+(q.get('t')||'-').slice(0,12)+'\nReason: '+$('r').value+'\n\n'+$('m').value)};
+</script>
+</div></main>
+<footer><div class="in"><span>© 2027 Kamaltech. All rights reserved.</span><a href="privacy-policy/">Privacy Policy</a><a href="terms-and-conditions/">Terms &amp; Conditions</a><a href="delete-account.html">Delete my online account</a></div></footer>
+</body>
+</html>
